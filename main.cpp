@@ -1,5 +1,6 @@
 #include <memory>
 #include <vector>
+#include <Eigen/Dense>
 
 struct Component {
   enum class Type {
